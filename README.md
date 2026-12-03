@@ -2,49 +2,137 @@
 
 <h3 align="center"><a href="https://github.com/Jackietomtam/wise-review/releases/latest">⬇ Download Wise Review for Mac</a></h3>
 
-<p align="center">Apple silicon (M1 and later) · Works offline · Free for non-commercial use</p>
+<p align="center">Apple silicon (M1 and later) · Works offline · No account needed · Free for non-commercial use</p>
 
-## How to use
+<p align="center">
+  <a href="#1-install">Install</a> ·
+  <a href="#2-study">Study</a> ·
+  <a href="#3-make-your-own-course-with-ai">Make a course with AI</a> ·
+  <a href="#4-ai-study-assistant">AI study assistant</a> ·
+  <a href="#5-translation">Translation</a> ·
+  <a href="#faq">FAQ</a>
+</p>
 
-### 1. Install
-1. Download the `.dmg` from the [latest release](https://github.com/Jackietomtam/wise-review/releases/latest).
-2. Open it and drag **Wise Review** into **Applications**.
-3. The first time, right-click the app in Applications and choose **Open** (the app is not notarized by Apple).
+---
 
-### 2. Study
-Pick a course, then work through each chapter in three steps:
+## What is Wise Review?
 
-| Step | What you do |
-| --- | --- |
-| **01 Quick Start** | Flip flashcards and rate each one *Know it* or *Needs work*. |
-| **02 Test** | Answer questions and see the explanation right after each answer. |
-| **03 Review** | Practise the questions you got wrong, with related follow-ups. |
+Wise Review is a Mac app that turns course material into a short, game-like study routine. Each chapter has flashcards, a test and a review round. You earn XP, combos and stars as you go, and the app keeps track of what you got wrong so you can practise it again.
 
-You earn XP, combos and stars as you go. The **Review center**, **Mistake book** and **Difficult flashcards** pages bring back what you need to practise again.
+It comes with a sample course (Investment and Portfolio Management). With the help of an AI assistant you can turn **any** subject into a Wise Review course in a few minutes, using your own slides and notes.
 
-### 3. Make your own course with AI
-1. On the course library page, click **Manage**, then **Download authoring kit (ZIP)** under **Add a course**.
-2. Send the ZIP **together with your course materials** (slides, lecture notes, past exams) to an AI assistant such as Claude or ChatGPT.
-3. Ask it to follow the authoring prompt inside the kit. It returns a course `.json` file.
-4. Back in **Add a course**, click **Choose JSON file** to install it.
+---
 
-### 4. Optional: AI study assistant
-Ask questions about the material, or click **Ask AI about this mistake** under a wrong answer to get it explained.
+## 1. Install
 
+<p align="center"><img src="assets/step-1-install.png" alt="Install Wise Review" width="100%"></p>
+
+1. Open the [latest release](https://github.com/Jackietomtam/wise-review/releases/latest) and download `Wise-Review-…-mac-arm64.dmg`.
+2. Open the DMG and drag **Wise Review** into **Applications**.
+3. **First launch only:** right-click Wise Review in Applications and choose **Open**, then confirm. macOS asks this once because the app is not notarized by Apple. After that it opens normally.
+
+> Prefer an installer? Download the `.pkg` from the same release and double-click it.
+
+---
+
+## 2. Study
+
+<p align="center"><img src="assets/step-2-study.png" alt="Study each chapter in three steps" width="100%"></p>
+
+Open a course to see its **learning path**. Every chapter has three steps:
+
+| Step | What you do | Tip |
+| --- | --- | --- |
+| **01 Quick Start** | Flip flashcards and rate each one **Know it** or **Needs work**. | Click the card or press <kbd>Space</kbd> to flip, <kbd>←</kbd> <kbd>→</kbd> to move. |
+| **02 Test** | Answer questions. The explanation appears right after you submit. | Press <kbd>1</kbd>–<kbd>9</kbd> to pick an option and <kbd>Enter</kbd> to submit. |
+| **03 Review** | Practise the questions you missed, plus related follow-up questions. | Unlocks after the test. Finish it to earn the chapter's last star. |
+
+The sidebar has more places to practise:
+
+- **Review center**: items that are due or still weak.
+- **Mistake book**: every question you got wrong, with your notes.
+- **Difficult flashcards**: cards you marked **Needs work**.
+- **Question bank**: browse and search every question in the course.
+- **Statistics**: your progress over time.
+
+A built-in **focus timer** suggests a short break every 25 minutes. You can change or turn it off in **Settings**.
+
+---
+
+## 3. Make your own course with AI
+
+<p align="center"><img src="assets/step-3-ai-course.png" alt="Make a course with AI" width="100%"></p>
+
+You don't need to write questions by hand. An AI assistant can build the whole course from your materials.
+
+1. **Download the authoring kit.** On the course library, click **Manage** → **+ Add course** → **Download authoring kit (ZIP)**. The kit contains the instructions (prompt) for the AI and a sample course to copy from.
+2. **Send it to an AI with your materials.** Open Claude, ChatGPT or another AI assistant. Attach the ZIP **and** your course materials, such as slides, lecture notes, a textbook chapter or past exams. Then ask something like:
+   > *Follow the authoring prompt in this kit and turn my attached materials into a Wise Review course JSON file.*
+3. **Import the result.** The AI returns a `.json` file. Back in **+ Add course**, click **Choose JSON file** and select it. The new course appears in your library.
+
+**Tips for a better course**
+- Give the AI the full material for one chapter at a time if your files are large.
+- Ask it to fix anything you don't like ("make chapter 2 harder", "add more flashcards") and import the new file again.
+- Check the questions before an exam. AI can make mistakes.
+
+---
+
+## 4. AI study assistant
+
+<p align="center"><img src="assets/step-4-ai-assistant.png" alt="AI study assistant" width="100%"></p>
+
+The study assistant explains wrong answers and answers questions about the material. It's optional and uses your own AI provider.
+
+**Set it up once**
 1. Go to **Settings → AI assistant**.
-2. Fill in an **API endpoint**, **Model** and **API key** from any OpenAI-compatible provider.
-3. Open the assistant with the round button in the bottom-right corner.
+2. Fill in the **API endpoint**, **Model** and **API key** of any provider that offers an OpenAI-compatible Chat Completions API. Your provider's documentation lists these values.
+3. Click **Save API key**.
 
-Your API key is stored only on your Mac. Usage is billed by your provider.
+**Use it**
+- After a wrong answer, click **Ask AI about this mistake**. The question and your answer are attached automatically.
+- Click **Use as mistake note** under a reply to save it to your mistake book.
+- Open the assistant any time with the round button in the bottom-right corner. You can attach TXT, MD, CSV or JSON files up to 1 MB, and earlier chats are kept under **History**.
 
-### 5. Optional: Translation
-Show a translation line under every question, option, explanation and flashcard.
+Your API key is stored securely on your Mac. Any usage cost is billed by your provider, not by Wise Review.
 
-1. Create a **Translator** resource in Microsoft Azure (the free tier is enough for most students) and copy its key and region.
-2. Go to **Settings → Translation**, choose a language under **Translate into**, then paste the key and region.
-3. Press **译** on any question or flashcard to turn translation on or off.
+---
 
-Translations are cached on your Mac, so each text is only translated once.
+## 5. Translation
+
+<p align="center"><img src="assets/step-5-translation.png" alt="Translation" width="100%"></p>
+
+Keep the original wording you'll see in the exam, with a translation line right underneath every question, option, explanation and flashcard.
+
+**Set it up once**
+1. In the [Microsoft Azure portal](https://portal.azure.com), create a **Translator** resource. The free tier is enough for most students.
+2. Copy one of its **keys** and its **region** (for example `westeurope` or `eastasia`).
+3. In Wise Review, go to **Settings → Translation**. Pick your language under **Translate into**, paste the key and region, and click **Save translator key**.
+
+**Use it**
+- Press **译** on any question or flashcard to show the translation. Press it again to hide it. The setting applies everywhere.
+- 15 languages are available, including Chinese (Simplified and Traditional), Portuguese, Spanish, French, German, Italian, Japanese, Korean, Russian, Arabic, Hindi and Vietnamese.
+- Translations are saved on your Mac, so each text is only translated once.
+
+---
+
+## FAQ
+
+**Is it free?**
+Yes, for personal, study and non-profit use. Commercial use is not permitted (see [License](#license)).
+
+**Where is my data stored?**
+Only on your Mac, in `~/Library/Application Support/Wise Review`. There is no account and nothing is uploaded. The only exceptions are the optional AI assistant and translation, which send the text you use them on to the provider you configured.
+
+**How do I update?**
+Download the new DMG, quit Wise Review, drag the new copy into Applications and choose **Replace**. Your courses and progress are kept.
+
+**Does it work on Intel Macs?**
+Not at the moment. The current build is for Apple silicon (M1 and later).
+
+**macOS says the app can't be opened.**
+Right-click the app in Applications and choose **Open**, then confirm. You only need to do this once.
+
+---
 
 ## License
 
