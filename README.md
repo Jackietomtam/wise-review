@@ -30,11 +30,9 @@ It comes with a sample course (Investment and Portfolio Management). With the he
 Open the [latest release](https://github.com/Jackietomtam/wise-review/releases/latest) and download the file for your computer.
 
 **Mac (Apple silicon)**
-1. Download `Wise-Review-…-mac-arm64.dmg`.
-2. Open the DMG and drag **Wise Review** into **Applications**.
-3. **First launch only:** right-click Wise Review in Applications and choose **Open**, then confirm. macOS asks this once because the app is not notarized by Apple.
-
-> Prefer an installer? Download the `.pkg` from the same release and double-click it.
+1. Download `Wise-Review-…-mac-arm64.pkg`.
+2. Open it and follow the steps. The installer puts **Wise Review** in **Applications**.
+3. macOS will say it can't verify the installer, because it is not notarized by Apple. Click **Done** (not *Move to Trash*), then open **System Settings → Privacy & Security**, scroll down to **Security** and click **Open Anyway** next to the Wise Review installer. Enter your password and click **Open**. You only need to do this once per download.
 
 **Windows 10/11 (64-bit)**
 1. Download `Wise-Review-…-win-x64-setup.exe`.
@@ -132,13 +130,13 @@ Yes, for personal, study and non-profit use. Commercial use is not permitted (se
 Only on your computer: `~/Library/Application Support/Wise Review` on Mac, `%APPDATA%\Wise Review` on Windows. There is no account and nothing is uploaded. The only exceptions are the optional AI assistant and translation, which send the text you use them on to the provider you configured.
 
 **How do I update?**
-Mac: quit Wise Review, drag the new copy from the new DMG into Applications and choose **Replace**. Windows: run the new setup file over the old version. Your courses and progress are kept.
+Mac: quit Wise Review and run the new `.pkg`. Windows: run the new setup file over the old version. Your courses and progress are kept.
 
 **Does it work on Intel Macs or Windows on ARM?**
 Intel Macs are not supported at the moment. Windows on ARM can run the 64-bit Windows version through Windows' built-in emulation.
 
 **My computer says the app can't be opened.**
-Mac: right-click the app in Applications and choose **Open**, then confirm. Windows: click **More info**, then **Run anyway**. You only need to do this once.
+Mac: click **Done**, then go to **System Settings → Privacy & Security** and click **Open Anyway**. Windows: click **More info**, then **Run anyway**. You only need to do this once.
 
 ---
 
