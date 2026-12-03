@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/poster.png" alt="Wise Review — turn any course into a study game" width="100%"></p>
 
-<h3 align="center"><a href="https://github.com/Jackietomtam/wise-review/releases/latest">⬇ Download Wise Review for Mac</a></h3>
+<h3 align="center"><a href="https://github.com/Jackietomtam/wise-review/releases/latest">⬇ Download Wise Review for Mac and Windows</a></h3>
 
-<p align="center">Apple silicon (M1 and later) · Works offline · No account needed · Free for non-commercial use</p>
+<p align="center">Mac (Apple silicon, M1 and later) · Windows 10/11 (64-bit) · Works offline · No account needed · Free for non-commercial use</p>
 
 <p align="center">
   <a href="#1-install">Install</a> ·
@@ -17,7 +17,7 @@
 
 ## What is Wise Review?
 
-Wise Review is a Mac app that turns course material into a short, game-like study routine. Each chapter has flashcards, a test and a review round. You earn XP, combos and stars as you go, and the app keeps track of what you got wrong so you can practise it again.
+Wise Review is a desktop app for Mac and Windows that turns course material into a short, game-like study routine. Each chapter has flashcards, a test and a review round. You earn XP, combos and stars as you go, and the app keeps track of what you got wrong so you can practise it again.
 
 It comes with a sample course (Investment and Portfolio Management). With the help of an AI assistant you can turn **any** subject into a Wise Review course in a few minutes, using your own slides and notes.
 
@@ -27,11 +27,19 @@ It comes with a sample course (Investment and Portfolio Management). With the he
 
 <p align="center"><img src="assets/step-1-install.png" alt="Install Wise Review" width="100%"></p>
 
-1. Open the [latest release](https://github.com/Jackietomtam/wise-review/releases/latest) and download `Wise-Review-…-mac-arm64.dmg`.
+Open the [latest release](https://github.com/Jackietomtam/wise-review/releases/latest) and download the file for your computer.
+
+**Mac (Apple silicon)**
+1. Download `Wise-Review-…-mac-arm64.dmg`.
 2. Open the DMG and drag **Wise Review** into **Applications**.
-3. **First launch only:** right-click Wise Review in Applications and choose **Open**, then confirm. macOS asks this once because the app is not notarized by Apple. After that it opens normally.
+3. **First launch only:** right-click Wise Review in Applications and choose **Open**, then confirm. macOS asks this once because the app is not notarized by Apple.
 
 > Prefer an installer? Download the `.pkg` from the same release and double-click it.
+
+**Windows 10/11 (64-bit)**
+1. Download `Wise-Review-…-win-x64-setup.exe`.
+2. Run it. If **Windows protected your PC** (SmartScreen) appears, click **More info**, then **Run anyway**. This appears because the installer is not code-signed.
+3. Follow the steps. You can choose the install folder. Wise Review is added to the Start menu and the desktop.
 
 ---
 
@@ -93,7 +101,7 @@ The study assistant explains wrong answers and answers questions about the mater
 - Click **Use as mistake note** under a reply to save it to your mistake book.
 - Open the assistant any time with the round button in the bottom-right corner. You can attach TXT, MD, CSV or JSON files up to 1 MB, and earlier chats are kept under **History**.
 
-Your API key is stored securely on your Mac. Any usage cost is billed by your provider, not by Wise Review.
+Your API key is stored securely on your computer. Any usage cost is billed by your provider, not by Wise Review.
 
 ---
 
@@ -111,7 +119,7 @@ Keep the original wording you'll see in the exam, with a translation line right 
 **Use it**
 - Press **译** on any question or flashcard to show the translation. Press it again to hide it. The setting applies everywhere.
 - 15 languages are available, including Chinese (Simplified and Traditional), Portuguese, Spanish, French, German, Italian, Japanese, Korean, Russian, Arabic, Hindi and Vietnamese.
-- Translations are saved on your Mac, so each text is only translated once.
+- Translations are saved on your computer, so each text is only translated once.
 
 ---
 
@@ -121,16 +129,16 @@ Keep the original wording you'll see in the exam, with a translation line right 
 Yes, for personal, study and non-profit use. Commercial use is not permitted (see [License](#license)).
 
 **Where is my data stored?**
-Only on your Mac, in `~/Library/Application Support/Wise Review`. There is no account and nothing is uploaded. The only exceptions are the optional AI assistant and translation, which send the text you use them on to the provider you configured.
+Only on your computer: `~/Library/Application Support/Wise Review` on Mac, `%APPDATA%\Wise Review` on Windows. There is no account and nothing is uploaded. The only exceptions are the optional AI assistant and translation, which send the text you use them on to the provider you configured.
 
 **How do I update?**
-Download the new DMG, quit Wise Review, drag the new copy into Applications and choose **Replace**. Your courses and progress are kept.
+Mac: quit Wise Review, drag the new copy from the new DMG into Applications and choose **Replace**. Windows: run the new setup file over the old version. Your courses and progress are kept.
 
-**Does it work on Intel Macs?**
-Not at the moment. The current build is for Apple silicon (M1 and later).
+**Does it work on Intel Macs or Windows on ARM?**
+Intel Macs are not supported at the moment. Windows on ARM can run the 64-bit Windows version through Windows' built-in emulation.
 
-**macOS says the app can't be opened.**
-Right-click the app in Applications and choose **Open**, then confirm. You only need to do this once.
+**My computer says the app can't be opened.**
+Mac: right-click the app in Applications and choose **Open**, then confirm. Windows: click **More info**, then **Run anyway**. You only need to do this once.
 
 ---
 
