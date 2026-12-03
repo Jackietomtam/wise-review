@@ -53,7 +53,7 @@ The sidebar has more places to practise:
 - **Mistake book**: every question you got wrong, with your notes.
 - **Difficult flashcards**: cards you marked **Needs work**.
 - **Question bank**: browse and search every question in the course.
-- **Statistics**: your progress over time.
+- **Statistics**: your accuracy and flashcard ratings.
 
 A built-in **focus timer** suggests a short break every 25 minutes. You can change or turn it off in **Settings**.
 
