@@ -32,9 +32,7 @@ Open the [latest release](https://github.com/Jackietomtam/wise-review/releases/l
 **Mac (Apple silicon)**
 1. Download `Wise-Review-…-mac-arm64.pkg`.
 2. Open it and follow the steps. The installer puts **Wise Review** in **Applications**.
-3. macOS will say it can't verify the installer, because it is not notarized by Apple. Click **Done** (not *Move to Trash*), then open **System Settings → Privacy & Security**, scroll down to **Security** and click **Open Anyway** next to the Wise Review installer. Enter your password and click **Open**. You only need to do this once per download.
-
-<p align="center"><img src="assets/mac-open-anyway.png" alt="Click Done, then System Settings → Privacy &amp; Security → Open Anyway" width="100%"></p>
+3. That's it. The installer is signed and notarized by Apple, so it opens with a normal double-click.
 
 **Windows 10/11 (64-bit)**
 1. Download `Wise-Review-…-win-x64-setup.exe`.
@@ -138,7 +136,7 @@ Mac: quit Wise Review and run the new `.pkg`. Windows: run the new setup file ov
 Intel Macs are not supported at the moment. Windows on ARM can run the 64-bit Windows version through Windows' built-in emulation.
 
 **My computer says the app can't be opened.**
-Mac: click **Done**, then go to **System Settings → Privacy & Security** and click **Open Anyway** ([see the picture](#1-install)). Windows: click **More info**, then **Run anyway**. You only need to do this once.
+Mac: since 1.0.47 the installer is notarized by Apple and opens normally. On older versions, click **Done**, then go to **System Settings → Privacy & Security** and click **Open Anyway**. Windows: click **More info**, then **Run anyway**. You only need to do this once.
 
 ---
 
